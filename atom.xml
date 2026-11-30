@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-11-27T07:29:14.984Z</updated>
+  <updated>2026-11-30T01:29:49.779Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -15,6 +15,29 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>windows 环境将 minio 注册成服务保持后台运行</title>
+    <link href="https://xyange.github.io/archives/25fe65c/"/>
+    <id>https://xyange.github.io/archives/25fe65c/</id>
+    <published>2026-11-30T01:39:45.000Z</published>
+    <updated>2026-11-30T01:29:49.779Z</updated>
+    
+    <summary type="html">
+    
+      windows 环境将 minio 注册成服务保持后台运行
+    
+    </summary>
+    
+    
+      <category term="windows" scheme="https://xyange.github.io/categories/windows/"/>
+    
+    
+      <category term="windows" scheme="https://xyange.github.io/tags/windows/"/>
+    
+      <category term="minio" scheme="https://xyange.github.io/tags/minio/"/>
+    
+  </entry>
   
   <entry>
     <title>ubuntu搭建nfs服务centos挂载访问</title>
@@ -460,31 +483,6 @@
       <category term="区块链" scheme="https://xyange.github.io/tags/%E5%8C%BA%E5%9D%97%E9%93%BE/"/>
     
       <category term="XRP" scheme="https://xyange.github.io/tags/XRP/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>基于Java的Android区块链钱包开发(ETH篇)</title>
-    <link href="https://xyange.github.io/archives/f9f76d56/"/>
-    <id>https://xyange.github.io/archives/f9f76d56/</id>
-    <published>2020-03-13T05:49:00.000Z</published>
-    <updated>2026-11-27T00:59:15.685Z</updated>
-    
-    <summary type="html">
-    
-      以太坊助记词生成公私钥、地址、查余额、转账等相关功能。
-    
-    </summary>
-    
-    
-      <category term="区块链" scheme="https://xyange.github.io/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/"/>
-    
-    
-      <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
-    
-      <category term="区块链" scheme="https://xyange.github.io/tags/%E5%8C%BA%E5%9D%97%E9%93%BE/"/>
-    
-      <category term="ETH" scheme="https://xyange.github.io/tags/ETH/"/>
     
   </entry>
   
