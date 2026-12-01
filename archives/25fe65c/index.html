@@ -120,7 +120,7 @@
 <meta property="og:description" content="windows 环境将 minio 注册成服务保持后台运行">
 <meta property="og:locale">
 <meta property="article:published_time" content="2026-11-30T01:39:45.000Z">
-<meta property="article:modified_time" content="2026-12-01T01:48:26.621Z">
+<meta property="article:modified_time" content="2026-12-01T02:25:39.200Z">
 <meta property="article:author" content="xyange">
 <meta property="article:tag" content="minio">
 <meta property="article:tag" content="windows">
@@ -408,7 +408,7 @@
               
                 <span class="post-meta-item-text">更新于&#58;</span>
               
-              <time title="更新于" itemprop="dateModified" datetime="2026-12-01T09:48:26+08:00">
+              <time title="更新于" itemprop="dateModified" datetime="2026-12-01T10:25:39+08:00">
                 2026-12-01
               </time>
             
@@ -476,7 +476,7 @@
                   <span class="post-meta-item-text">字数&#58;</span>
                 
                 <span title="字数">
-                  117
+                  584
                 </span>
               
 
@@ -492,7 +492,7 @@
                   <span class="post-meta-item-text">阅读时长 &asymp;</span>
                 
                 <span title="阅读时长">
-                  1 分钟
+                  2 分钟
                 </span>
               
             </span>
@@ -520,7 +520,12 @@
 
       
         <h2 id="为什么要将-minio-注册成服务"><a href="#为什么要将-minio-注册成服务" class="headerlink" title="为什么要将 minio  注册成服务"></a>为什么要将 minio  注册成服务</h2><p>minio 在 windows 上使用时，只能使用 cmd 执行 .\minio.exe server .\data 才能运行。并且关闭 cmd 窗口后，minio 也会关闭。所以需要将 minio 注册成服务保持后台运行.</p>
-<h2 id="如何将-minio-注册成服务"><a href="#如何将-minio-注册成服务" class="headerlink" title="如何将 minio 注册成服务"></a>如何将 minio 注册成服务</h2><p>1、下载  WinSW:<a target="_blank" rel="noopener" href="https://github.com/winsw/winsw/releases">https://github.com/winsw/winsw/releases</a><br>2、将 WinSW.exe 复制到 minio.exe 同级目录下，并将 WinSW.exe 重命名为自己想定义的服务名称 (例:minio-server.exe).</p>
+<h2 id="如何将-minio-注册成服务"><a href="#如何将-minio-注册成服务" class="headerlink" title="如何将 minio 注册成服务"></a>如何将 minio 注册成服务</h2><p>1、下载  WinSW:<a target="_blank" rel="noopener" href="https://github.com/winsw/winsw/releases">https://github.com/winsw/winsw/releases</a><br>2、将 WinSW.exe 复制到 minio.exe 同级目录下，并将 WinSW.exe 重命名为自己想定义的服务名称 (例:minio-server.exe).<br>3、同目录下创建与定义的服务名称相同的.xml  配置文件 (例:minio-server.xml).<br>4、配置.xml 配置文件 。以下配置为例，需要先将 minio 的目录配置环境变量为 MINIO_HOME .</p>
+<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br></pre></td><td class="code"><pre><span class="line">&lt;service&gt;</span><br><span class="line">    &lt;!-- 指定Windows内部用户标识服务的唯一id --&gt;</span><br><span class="line">    &lt;id&gt;minio-server&lt;/id&gt;</span><br><span class="line">    &lt;!-- 指定Windows服务的简短唯一名称 --&gt;</span><br><span class="line">    &lt;name&gt;minio-server&lt;/name&gt;</span><br><span class="line">    &lt;!-- 对服务的完整描述 --&gt;</span><br><span class="line">    &lt;description&gt;minio文件存储服务器&lt;/description&gt;</span><br><span class="line">    &lt;!-- 可设置环境变量 --&gt;</span><br><span class="line">    &lt;env name=&quot;MINIO_HOME&quot; value=&quot;%BASE%&quot;/&gt;</span><br><span class="line">    &lt;!-- 指定要启动的可执行文件 --&gt;</span><br><span class="line">    &lt;executable&gt;%BASE%\minio.exe&lt;/executable&gt;</span><br><span class="line">    &lt;!-- 指定传递参数给可执行文件,多个参数以空格间隔 --&gt;</span><br><span class="line">    &lt;arguments&gt;server &quot;%BASE%\data&quot;&lt;/arguments&gt;</span><br><span class="line">    &lt;!-- 指定日志文件的目录,默认为配置文件所在的目录 --&gt;</span><br><span class="line">    &lt;logpath&gt;%BASE%\logs&lt;/logpath&gt;</span><br><span class="line">    &lt;!-- 设置日志模式为按文件大小和时间滚动 --&gt;</span><br><span class="line">    &lt;log mode=&quot;roll-by-size-time&quot;&gt;</span><br><span class="line">        &lt;!-- 日志文件大小为10240kb生成新日志文件 --&gt;</span><br><span class="line">        &lt;sizeThreshold&gt;10240&lt;/sizeThreshold&gt;</span><br><span class="line">        &lt;!-- 设置日志文件名按时间的格式 --&gt;</span><br><span class="line">        &lt;pattern&gt;yyyyMMdd&lt;/pattern&gt;</span><br><span class="line">        &lt;!-- 设置每天按时间滚动日志的时间 --&gt;</span><br><span class="line">        &lt;autoRollAtTime&gt;00:00:00&lt;/autoRollAtTime&gt;</span><br><span class="line">        &lt;!-- 文件保留天数(需要autoRollAtTime同时使用) --&gt;</span><br><span class="line">        &lt;zipOlderThanNumDays&gt;5&lt;/zipOlderThanNumDays&gt;</span><br><span class="line">        &lt;!-- &lt;zipDateFormat&gt;yyyyMMdd&lt;/zipDateFormat&gt; --&gt;</span><br><span class="line">    &lt;/log&gt;</span><br><span class="line">&lt;/service&gt;</span><br></pre></td></tr></table></figure></div>
+<p>5、cmd  执行名 minio-server.exe install 安装服务.</p>
+<pre><code>D:\develop\minio&gt;minio-server.exe install
+2022-08-26 09:56:16,861 INFO  - Installing service &apos;minio-server (minio-server)&apos;...
+2022-08-26 09:56:16,878 INFO  - Service &apos;minio-server (minio-server)&apos; was installed successfully.</code></pre><p>6、安装完成后，在任务管理器中 服务 tab 栏下找到名称为 minio-server 的服务器右键开始启动服务.</p>
 
 
         
@@ -555,7 +560,7 @@
   <p><span>本文标题:</span><a href="/archives/25fe65c/">windows 环境将 minio 注册成服务保持后台运行</a></p>
   <p><span>文章作者:</span><a href="/" title="访问  的个人博客"></a></p>
   <p><span>发布时间:</span>2026年11月30日 - 09:39:45</p>
-  <p><span>最后更新:</span>2026年12月01日 - 09:48:26</p>
+  <p><span>最后更新:</span>2026年12月01日 - 10:25:39</p>
   <p><span>原始链接:</span><a href="/archives/25fe65c/" title="windows 环境将 minio 注册成服务保持后台运行">https://xyange.github.io/archives/25fe65c/</a>
     <span class="copy-path"  title="点击复制文章链接"><i class="fa fa-clipboard" data-clipboard-text="https://xyange.github.io/archives/25fe65c/"  aria-label="复制成功！"></i></span>
   </p>
