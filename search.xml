@@ -23,6 +23,7 @@
     <title>windows 环境将 minio 注册成服务保持后台运行</title>
     <url>/archives/25fe65c/</url>
     <content><![CDATA[<h2 id="为什么要将-minio-注册成服务"><a href="#为什么要将-minio-注册成服务" class="headerlink" title="为什么要将 minio  注册成服务"></a>为什么要将 minio  注册成服务</h2><p>minio 在 windows 上使用时，只能使用 cmd 执行 .\minio.exe server .\data 才能运行。并且关闭 cmd 窗口后，minio 也会关闭。所以需要将 minio 注册成服务保持后台运行.</p>
+<h2 id="如何将-minio-注册成服务"><a href="#如何将-minio-注册成服务" class="headerlink" title="如何将 minio 注册成服务"></a>如何将 minio 注册成服务</h2><p>1、下载  WinSW:<a href="https://github.com/winsw/winsw/releases">https://github.com/winsw/winsw/releases</a><br>2、将 WinSW.exe 复制到 minio.exe 同级目录下，并将 WinSW.exe 重命名为自己想定义的服务名称 (例:minio-server.exe).</p>
 ]]></content>
       <categories>
         <category>windows</category>
@@ -205,8 +206,8 @@
         <category>Android</category>
       </categories>
       <tags>
-        <tag>Android</tag>
         <tag>Java</tag>
+        <tag>Android</tag>
       </tags>
   </entry>
   <entry>
@@ -1377,8 +1378,8 @@ var vm = new Vue({
         <category>区块链</category>
       </categories>
       <tags>
-        <tag>Android</tag>
         <tag>Java</tag>
+        <tag>Android</tag>
         <tag>区块链</tag>
       </tags>
   </entry>
