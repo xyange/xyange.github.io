@@ -20,6 +20,22 @@
       </tags>
   </entry>
   <entry>
+    <title>labelimg+yolo缺陷识别</title>
+    <url>/archives/38a0a937/</url>
+    <content><![CDATA[<h3 id="python环境"><a href="#python环境" class="headerlink" title="python环境"></a>python环境</h3><p><img src="https://i-blog.csdnimg.cn/direct/7ac2edaa50f8481aa6055aec9feff76a.png" alt="在这里插入图片描述"></p>
+<h3 id="labelimg"><a href="#labelimg" class="headerlink" title="labelimg"></a>labelimg</h3><p><a href="https://github.com/ailib/labelImg">github下载</a><br>进入到labelImg-master目录下启动</p>
+<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="JAVA"><figure class="iseeu highlight /java"><table><tr><td class="code"><pre><span class="line">python3 labelImg.py</span><br></pre></td></tr></table></figure></div>
+<p><a href="https://blog.csdn.net/knighthood2001/article/details/125883343?fromshare=blogdetail&sharetype=blogdetail&sharerId=125883343&sharerefer=PC&sharesource=m0_65963495&sharefrom=from_link">使用方法</a></p>
+<h3 id="yolo"><a href="#yolo" class="headerlink" title="yolo"></a>yolo</h3><p><a href="https://download.csdn.net/download/qq_36580022/91067966">ultralytics资源下载</a></p>
+<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="JAVA"><figure class="iseeu highlight /java"><table><tr><td class="code"><pre><span class="line">python3 install YOLO</span><br><span class="line">pip3 install ultralytics</span><br></pre></td></tr></table></figure></div>]]></content>
+      <categories>
+        <category>ai</category>
+      </categories>
+      <tags>
+        <tag>yolo</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>windows 环境将 minio 注册成服务保持后台运行</title>
     <url>/archives/25fe65c/</url>
     <content><![CDATA[<h2 id="为什么要将-minio-注册成服务"><a href="#为什么要将-minio-注册成服务" class="headerlink" title="为什么要将 minio  注册成服务"></a>为什么要将 minio  注册成服务</h2><p>minio 在 windows 上使用时，只能使用 cmd 执行 .\minio.exe server .\data 才能运行。并且关闭 cmd 窗口后，minio 也会关闭。所以需要将 minio 注册成服务保持后台运行.</p>

@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-01T02:25:39.200Z</updated>
+  <updated>2026-12-02T07:59:39.192Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -15,6 +15,27 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>labelimg+yolo缺陷识别</title>
+    <link href="https://xyange.github.io/archives/38a0a937/"/>
+    <id>https://xyange.github.io/archives/38a0a937/</id>
+    <published>2026-12-02T07:58:16.000Z</published>
+    <updated>2026-12-02T07:59:39.192Z</updated>
+    
+    <summary type="html">
+    
+      labelimg+yolo缺陷识别
+    
+    </summary>
+    
+    
+      <category term="ai" scheme="https://xyange.github.io/categories/ai/"/>
+    
+    
+      <category term="yolo" scheme="https://xyange.github.io/tags/yolo/"/>
+    
+  </entry>
   
   <entry>
     <title>windows 环境将 minio 注册成服务保持后台运行</title>
@@ -458,31 +479,6 @@
       <category term="Android Studio" scheme="https://xyange.github.io/tags/Android-Studio/"/>
     
       <category term="异常" scheme="https://xyange.github.io/tags/%E5%BC%82%E5%B8%B8/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>基于Java的Android区块链钱包开发(XRP篇)</title>
-    <link href="https://xyange.github.io/archives/7937af06/"/>
-    <id>https://xyange.github.io/archives/7937af06/</id>
-    <published>2020-03-13T05:52:00.000Z</published>
-    <updated>2026-11-27T00:59:15.687Z</updated>
-    
-    <summary type="html">
-    
-      瑞波币助记词生成公私钥、地址、查余额、转账等相关功能。
-    
-    </summary>
-    
-    
-      <category term="区块链" scheme="https://xyange.github.io/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/"/>
-    
-    
-      <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
-    
-      <category term="区块链" scheme="https://xyange.github.io/tags/%E5%8C%BA%E5%9D%97%E9%93%BE/"/>
-    
-      <category term="XRP" scheme="https://xyange.github.io/tags/XRP/"/>
     
   </entry>
   
