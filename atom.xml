@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-03T00:32:56.975Z</updated>
+  <updated>2026-12-04T00:49:10.241Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Java 根据经纬度 角度 距离求另一个点坐标</title>
+    <link href="https://xyange.github.io/archives/a482636e/"/>
+    <id>https://xyange.github.io/archives/a482636e/</id>
+    <published>2026-12-04T00:48:45.000Z</published>
+    <updated>2026-12-04T00:49:10.241Z</updated>
+    
+    <summary type="html">
+    
+      Java 根据经纬度 角度 距离求另一个点坐标
+    
+    </summary>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/categories/Java/"/>
+    
+      <category term="GIS" scheme="https://xyange.github.io/categories/Java/GIS/"/>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
+    
+      <category term="GIS" scheme="https://xyange.github.io/tags/GIS/"/>
+    
+  </entry>
   
   <entry>
     <title>labelimg+yolo缺陷识别</title>
@@ -227,9 +252,9 @@
       <category term="Android" scheme="https://xyange.github.io/categories/Java/Android/"/>
     
     
-      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
-    
       <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
     
   </entry>
   
@@ -401,9 +426,9 @@
       <category term="Vue" scheme="https://xyange.github.io/categories/Vue/"/>
     
     
-      <category term="Vue" scheme="https://xyange.github.io/tags/Vue/"/>
-    
       <category term="前端" scheme="https://xyange.github.io/tags/%E5%89%8D%E7%AB%AF/"/>
+    
+      <category term="Vue" scheme="https://xyange.github.io/tags/Vue/"/>
     
       <category term="RuoYi" scheme="https://xyange.github.io/tags/RuoYi/"/>
     
@@ -454,31 +479,6 @@
       <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
     
       <category term="SpringBoot" scheme="https://xyange.github.io/tags/SpringBoot/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Android Studio编译报错总结</title>
-    <link href="https://xyange.github.io/archives/32c89b04/"/>
-    <id>https://xyange.github.io/archives/32c89b04/</id>
-    <published>2020-03-30T05:34:19.000Z</published>
-    <updated>2026-11-27T00:59:15.684Z</updated>
-    
-    <summary type="html">
-    
-      Android Studio编译报错总结。
-    
-    </summary>
-    
-    
-      <category term="Android" scheme="https://xyange.github.io/categories/Android/"/>
-    
-    
-      <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
-    
-      <category term="Android Studio" scheme="https://xyange.github.io/tags/Android-Studio/"/>
-    
-      <category term="异常" scheme="https://xyange.github.io/tags/%E5%BC%82%E5%B8%B8/"/>
     
   </entry>
   
