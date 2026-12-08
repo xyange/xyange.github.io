@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-07T01:02:24.210Z</updated>
+  <updated>2026-12-08T05:15:13.483Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -17,11 +17,36 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>Java 两点经纬度计算距离和角度</title>
+    <link href="https://xyange.github.io/archives/41e969e5/"/>
+    <id>https://xyange.github.io/archives/41e969e5/</id>
+    <published>2026-12-08T05:14:45.000Z</published>
+    <updated>2026-12-08T05:15:13.483Z</updated>
+    
+    <summary type="html">
+    
+      Java 两点经纬度计算距离和角度
+    
+    </summary>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/categories/Java/"/>
+    
+      <category term="GIS" scheme="https://xyange.github.io/categories/Java/GIS/"/>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
+    
+      <category term="GIS" scheme="https://xyange.github.io/tags/GIS/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Java 计算二维坐标系两点坐标角度</title>
     <link href="https://xyange.github.io/archives/84e099bb/"/>
     <id>https://xyange.github.io/archives/84e099bb/</id>
     <published>2026-12-07T01:02:45.000Z</published>
-    <updated>2026-12-07T01:02:24.210Z</updated>
+    <updated>2026-12-07T01:02:32.936Z</updated>
     
     <summary type="html">
     
@@ -277,9 +302,9 @@
       <category term="Android" scheme="https://xyange.github.io/categories/Java/Android/"/>
     
     
-      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
-    
       <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
     
   </entry>
   
@@ -456,31 +481,6 @@
       <category term="Vue" scheme="https://xyange.github.io/tags/Vue/"/>
     
       <category term="RuoYi" scheme="https://xyange.github.io/tags/RuoYi/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>通过命令行生成Android数字证书</title>
-    <link href="https://xyange.github.io/archives/6bcd271c/"/>
-    <id>https://xyange.github.io/archives/6bcd271c/</id>
-    <published>2020-03-31T02:50:03.000Z</published>
-    <updated>2026-11-27T00:59:15.690Z</updated>
-    
-    <summary type="html">
-    
-      通过命令行生成Android数字证书。
-    
-    </summary>
-    
-    
-      <category term="Android" scheme="https://xyange.github.io/categories/Android/"/>
-    
-    
-      <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
-    
-      <category term="Android Studio" scheme="https://xyange.github.io/tags/Android-Studio/"/>
-    
-      <category term="证书" scheme="https://xyange.github.io/tags/%E8%AF%81%E4%B9%A6/"/>
     
   </entry>
   
