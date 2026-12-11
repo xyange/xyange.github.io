@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-09T05:30:17.261Z</updated>
+  <updated>2026-12-11T00:43:52.151Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Java 三角形求边长和角度</title>
+    <link href="https://xyange.github.io/archives/95cd9e3/"/>
+    <id>https://xyange.github.io/archives/95cd9e3/</id>
+    <published>2026-12-11T00:43:35.000Z</published>
+    <updated>2026-12-11T00:43:52.151Z</updated>
+    
+    <summary type="html">
+    
+      Java 三角形求边长和角度
+    
+    </summary>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/categories/Java/"/>
+    
+      <category term="GIS" scheme="https://xyange.github.io/categories/Java/GIS/"/>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
+    
+      <category term="GIS" scheme="https://xyange.github.io/tags/GIS/"/>
+    
+  </entry>
   
   <entry>
     <title>Java 两点经纬度计算距离和角度</title>
@@ -456,31 +481,6 @@
       <category term="Linux" scheme="https://xyange.github.io/tags/Linux/"/>
     
       <category term="服务器搭建" scheme="https://xyange.github.io/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%90%AD%E5%BB%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>初次 使用RuoYi 若依框架总结（前端）</title>
-    <link href="https://xyange.github.io/archives/a87e2227/"/>
-    <id>https://xyange.github.io/archives/a87e2227/</id>
-    <published>2020-08-16T05:00:00.000Z</published>
-    <updated>2026-11-27T00:59:15.690Z</updated>
-    
-    <summary type="html">
-    
-      初次 使用RuoYi 若依框架总结（前端）
-    
-    </summary>
-    
-    
-      <category term="Vue" scheme="https://xyange.github.io/categories/Vue/"/>
-    
-    
-      <category term="Vue" scheme="https://xyange.github.io/tags/Vue/"/>
-    
-      <category term="前端" scheme="https://xyange.github.io/tags/%E5%89%8D%E7%AB%AF/"/>
-    
-      <category term="RuoYi" scheme="https://xyange.github.io/tags/RuoYi/"/>
     
   </entry>
   

@@ -20,6 +20,42 @@
       </tags>
   </entry>
   <entry>
+    <title>Java 三角形求边长和角度</title>
+    <url>/archives/95cd9e3/</url>
+    <content><![CDATA[<h2 id="代码实现"><a href="#代码实现" class="headerlink" title="代码实现"></a>代码实现</h2><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">//计算三条边</span><br><span class="line"></span><br><span class="line">double a = Math.sqrt((x2 - x3) * (x2 - x3) + (y2 - y3) * (y2- y3));</span><br><span class="line"></span><br><span class="line">double b = Math.sqrt((x1 - x3) * (x1 - x3) + (y1 - y3) * (y1 - y3));</span><br><span class="line"></span><br><span class="line">double c = Math.sqrt((x1 - x2) * (x1 - x2) + (y1 - y2) * (y1 - y2));</span><br><span class="line"></span><br><span class="line">//计算三个角</span><br><span class="line"></span><br><span class="line">double A = Math.toDegrees(Math.acos((a * a - b * b - c * c) / (-2 * b * c)));</span><br><span class="line"></span><br><span class="line">double B = Math.toDegrees(Math.acos((b * b - a * a - c * c) / (-2 * a * c)));</span><br><span class="line"></span><br><span class="line">double C = Math.toDegrees(Math.acos((c * c - a * a - b * b) / (-2 * a * b)));</span><br><span class="line"># 距离</span><br><span class="line"></span><br></pre></td></tr></table></figure></div>
+<pre><code>/**
+ *
+ * @param long1 经度1
+ * @param lat1 纬度1
+ * @param long2 经度2
+ * @param lat2 纬度2
+ * @return 米
+ */
+public static double getDistance(double long1, double lat1, double long2, double lat2) {
+    double a, b, R;
+    R = 6378137; // 地球半径
+    lat1 = lat1 * Math.PI / 180.0;
+    lat2 = lat2 * Math.PI / 180.0;
+    a = lat1 - lat2;
+    b = (long1 - long2) * Math.PI / 180.0;
+    double d;
+    double sa2, sb2;
+    sa2 = Math.sin(a / 2.0);
+    sb2 = Math.sin(b / 2.0);
+    d = 2 * R * Math.asin(Math.sqrt(sa2 * sa2 + Math.cos(lat1) * Math.cos(lat2) * sb2 * sb2));
+    return d;
+}</code></pre><p>```</p>
+]]></content>
+      <categories>
+        <category>Java</category>
+        <category>GIS</category>
+      </categories>
+      <tags>
+        <tag>Java</tag>
+        <tag>GIS</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Java 两点经纬度计算距离和角度</title>
     <url>/archives/41e969e5/</url>
     <content><![CDATA[<h1 id="角度"><a href="#角度" class="headerlink" title="角度"></a>角度</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">/*</span><br><span class="line">     * 计算两点对于正北方向的朝向角度 [0,360]</span><br><span class="line">     * @param &#123;*&#125; start format:&#123;&#x27;latitude&#x27;: 30, &#x27;longitude&#x27;: 120 &#125;</span><br><span class="line">     * @param &#123;*&#125; end</span><br><span class="line">     */</span><br><span class="line">    private static double bearing(List&lt;Double&gt; start, List&lt;Double&gt; end) &#123;</span><br><span class="line">        double rad = Math.PI / 180,</span><br><span class="line">                lat1 = start.get(1) * rad,</span><br><span class="line">                lat2 = end.get(1) * rad,</span><br><span class="line">                lon1 = start.get(0) * rad,</span><br><span class="line">                lon2 = end.get(0) * rad;</span><br><span class="line">        double a = Math.sin(lon2 - lon1) * Math.cos(lat2);</span><br><span class="line">        double b = Math.cos(lat1) * Math.sin(lat2) -</span><br><span class="line">                Math.sin(lat1) * Math.cos(lat2) * Math.cos(lon2 - lon1);</span><br><span class="line">        double angle = radiansToDegrees(Math.atan2(a, b));</span><br><span class="line">        if (angle &lt; 0) &#123;</span><br><span class="line">            angle = 360 + angle;</span><br><span class="line">        &#125;</span><br><span class="line">        return angle;</span><br><span class="line">    &#125;</span><br><span class="line">    /*</span><br><span class="line">     * 弧度转换为角度</span><br><span class="line">     */</span><br><span class="line">    private static double radiansToDegrees(double radians) &#123;</span><br><span class="line">      double degrees = radians % (2 * Math.PI);</span><br><span class="line">      return degrees * 180 / Math.PI;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure></div>
