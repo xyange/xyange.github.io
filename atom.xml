@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-11T00:43:52.151Z</updated>
+  <updated>2026-12-14T01:22:45.793Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -17,11 +17,36 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>vue上传图片到指定文件夹</title>
+    <link href="https://xyange.github.io/archives/ddefd401/"/>
+    <id>https://xyange.github.io/archives/ddefd401/</id>
+    <published>2026-12-14T01:21:35.000Z</published>
+    <updated>2026-12-14T01:22:45.793Z</updated>
+    
+    <summary type="html">
+    
+      vue上传图片到指定文件夹
+    
+    </summary>
+    
+    
+      <category term="Vue" scheme="https://xyange.github.io/categories/Vue/"/>
+    
+      <category term="Java" scheme="https://xyange.github.io/categories/Vue/Java/"/>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
+    
+      <category term="Vue" scheme="https://xyange.github.io/tags/Vue/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Java 三角形求边长和角度</title>
     <link href="https://xyange.github.io/archives/95cd9e3/"/>
     <id>https://xyange.github.io/archives/95cd9e3/</id>
     <published>2026-12-11T00:43:35.000Z</published>
-    <updated>2026-12-11T00:43:52.151Z</updated>
+    <updated>2026-12-11T00:44:01.400Z</updated>
     
     <summary type="html">
     
@@ -458,29 +483,6 @@
     
     
       <category term="前端" scheme="https://xyange.github.io/tags/%E5%89%8D%E7%AB%AF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Windows系统删除并改为Centos8.X系统</title>
-    <link href="https://xyange.github.io/archives/6815fed9/"/>
-    <id>https://xyange.github.io/archives/6815fed9/</id>
-    <published>2020-08-18T02:22:00.000Z</published>
-    <updated>2026-11-27T00:59:15.687Z</updated>
-    
-    <summary type="html">
-    
-      Windows系统删除并改为Centos8.X系统
-    
-    </summary>
-    
-    
-      <category term="Linux" scheme="https://xyange.github.io/categories/Linux/"/>
-    
-    
-      <category term="Linux" scheme="https://xyange.github.io/tags/Linux/"/>
-    
-      <category term="服务器搭建" scheme="https://xyange.github.io/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%90%AD%E5%BB%BA/"/>
     
   </entry>
   
