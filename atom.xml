@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-15T02:08:13.987Z</updated>
+  <updated>2026-12-16T05:11:48.542Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>js显示在线tif图片</title>
+    <link href="https://xyange.github.io/archives/3366bfda/"/>
+    <id>https://xyange.github.io/archives/3366bfda/</id>
+    <published>2026-12-16T05:11:20.000Z</published>
+    <updated>2026-12-16T05:11:48.542Z</updated>
+    
+    <summary type="html">
+    
+      js显示在线tif图片
+    
+    </summary>
+    
+    
+      <category term="Vue" scheme="https://xyange.github.io/categories/Vue/"/>
+    
+      <category term="Java" scheme="https://xyange.github.io/categories/Vue/Java/"/>
+    
+    
+      <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
+    
+      <category term="Vue" scheme="https://xyange.github.io/tags/Vue/"/>
+    
+  </entry>
   
   <entry>
     <title>vue上传图片到指定文件夹</title>
@@ -454,27 +479,6 @@
     <summary type="html">
     
       Vue组件化开发。
-    
-    </summary>
-    
-    
-      <category term="Vue" scheme="https://xyange.github.io/categories/Vue/"/>
-    
-    
-      <category term="前端" scheme="https://xyange.github.io/tags/%E5%89%8D%E7%AB%AF/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Vue基础语法</title>
-    <link href="https://xyange.github.io/archives/e0886ac8/"/>
-    <id>https://xyange.github.io/archives/e0886ac8/</id>
-    <published>2020-11-02T04:32:19.000Z</published>
-    <updated>2026-11-27T00:59:15.686Z</updated>
-    
-    <summary type="html">
-    
-      Vue基础语法。
     
     </summary>
     
