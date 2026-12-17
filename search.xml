@@ -23,7 +23,7 @@
     <title>js显示在线tif图片</title>
     <url>/archives/3366bfda/</url>
     <content><![CDATA[<h1 id="安装tiff插件"><a href="#安装tiff插件" class="headerlink" title="安装tiff插件"></a>安装tiff插件</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">npm install tiff.js</span><br></pre></td></tr></table></figure></div>
-<h1 id="vue"><a href="#vue" class="headerlink" title="vue"></a>vue</h1>]]></content>
+<h1 id="vue"><a href="#vue" class="headerlink" title="vue"></a>vue</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;div class=&quot;home-container-wrap&quot;&gt;</span><br><span class="line">    &lt;p v-if=&quot;!dataUrl&quot; style=&quot;color: red;&quot;&gt;正在加载中&lt;/p&gt;</span><br><span class="line">    &lt;img v-else :src=&quot;dataUrl&quot; style=&quot;width: 400px; height: 400px;&quot; alt=&quot;&quot;&gt;</span><br><span class="line">  &lt;/div&gt;</span><br><span class="line">&lt;/template&gt;</span><br><span class="line"></span><br><span class="line">&lt;script&gt;</span><br><span class="line"></span><br><span class="line">export default &#123;</span><br><span class="line">  name: &#x27;Index&#x27;,</span><br><span class="line">  data () &#123;</span><br><span class="line">    return &#123;</span><br><span class="line">      dataUrl: &#x27;&#x27;</span><br><span class="line">    &#125;</span><br><span class="line">  &#125;,</span><br><span class="line">  mounted () &#123;</span><br><span class="line">    this.getTiffDataUrlHandler()</span><br><span class="line">  &#125;,</span><br><span class="line">  methods: &#123;</span><br><span class="line">    // 获取tif图的dataUrl base64编码进行展示</span><br><span class="line">    async getTiffDataUrlHandler () &#123;</span><br><span class="line">      const response = await fetch(&#x27;http://39.105.42.174:9199/guangfu/tif/123.tif&#x27;)</span><br><span class="line">      const buffer = await response.arrayBuffer()</span><br><span class="line">      const Tiff = require(&#x27;tiff.js&#x27;)</span><br><span class="line">      const tiff = new Tiff(&#123; buffer &#125;)</span><br><span class="line">      this.dataUrl = tiff.toDataURL()</span><br><span class="line">    &#125;</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line">&lt;/script&gt;</span><br></pre></td></tr></table></figure></div>]]></content>
       <categories>
         <category>Vue</category>
         <category>Java</category>
@@ -1514,8 +1514,8 @@ var vm = new Vue({
       </categories>
       <tags>
         <tag>Android</tag>
-        <tag>Java</tag>
         <tag>区块链</tag>
+        <tag>Java</tag>
       </tags>
   </entry>
   <entry>
