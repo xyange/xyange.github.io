@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="https://xyange.github.io/"/>
-  <updated>2026-12-21T03:27:44.216Z</updated>
+  <updated>2026-12-22T00:40:07.563Z</updated>
   <id>https://xyange.github.io/</id>
   
   <author>
@@ -21,7 +21,7 @@
     <link href="https://xyange.github.io/archives/735f2f7d/"/>
     <id>https://xyange.github.io/archives/735f2f7d/</id>
     <published>2026-12-21T03:27:29.000Z</published>
-    <updated>2026-12-21T03:27:44.216Z</updated>
+    <updated>2026-12-22T00:40:07.563Z</updated>
     
     <summary type="html">
     
@@ -398,9 +398,9 @@
       <category term="Android" scheme="https://xyange.github.io/categories/Java/Android/"/>
     
     
-      <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
-    
       <category term="Java" scheme="https://xyange.github.io/tags/Java/"/>
+    
+      <category term="Android" scheme="https://xyange.github.io/tags/Android/"/>
     
   </entry>
   

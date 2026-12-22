@@ -22,7 +22,8 @@
   <entry>
     <title>Ubuntu22.04安装jdk8、redis、srs</title>
     <url>/archives/735f2f7d/</url>
-    <content><![CDATA[<h1 id="jdk8"><a href="#jdk8" class="headerlink" title="jdk8"></a>jdk8</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt install openjdk-8-jre-headless</span><br></pre></td></tr></table></figure></div>]]></content>
+    <content><![CDATA[<h1 id="jdk8"><a href="#jdk8" class="headerlink" title="jdk8"></a>jdk8</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt install openjdk-8-jre-headless</span><br></pre></td></tr></table></figure></div>
+<h1 id="redis"><a href="#redis" class="headerlink" title="redis"></a>redis</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt-get install redis-server</span><br><span class="line">修改配置文件</span><br><span class="line">sudo vim /etc/redis/redis.conf</span><br><span class="line"></span><br><span class="line"># 注释掉绑定地址#bind 127.0.0.1，让Redis可远程访问</span><br><span class="line"># bind 127.0.0.1 ::1</span><br><span class="line"></span><br><span class="line">#取消注释requirepass 启动密码认证，并设置访问密码</span><br><span class="line">requirepass your-pass-word</span><br><span class="line"></span><br><span class="line">#解除保护模式 同样是为了让所有访问redis</span><br><span class="line">protected-mode no</span><br><span class="line"></span><br><span class="line">将redis作为服务进行管理，从而为您提供对其操作的更多控制(可以使用 service redis restart)</span><br><span class="line">supervised systemd</span><br><span class="line"></span><br><span class="line"># 以守护进程运行Redis </span><br><span class="line">daemonize yes</span><br><span class="line"></span><br><span class="line">重启服务来刷新配置</span><br><span class="line">systemctl restart redis-server</span><br><span class="line"></span><br><span class="line">查看redis 状态</span><br><span class="line">sudo systemctl status redis</span><br></pre></td></tr></table></figure></div>]]></content>
       <categories>
         <category>ubuntu</category>
       </categories>
@@ -353,8 +354,8 @@ public static double getDistance(double long1, double lat1, double long2, double
         <category>Android</category>
       </categories>
       <tags>
-        <tag>Android</tag>
         <tag>Java</tag>
+        <tag>Android</tag>
       </tags>
   </entry>
   <entry>
@@ -1525,9 +1526,9 @@ var vm = new Vue({
         <category>区块链</category>
       </categories>
       <tags>
+        <tag>Java</tag>
         <tag>Android</tag>
         <tag>区块链</tag>
-        <tag>Java</tag>
       </tags>
   </entry>
   <entry>
