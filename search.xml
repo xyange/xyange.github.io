@@ -20,6 +20,18 @@
       </tags>
   </entry>
   <entry>
+    <title>ubuntu18.04安装mysql5.7</title>
+    <url>/archives/865f1804/</url>
+    <content><![CDATA[<h1 id="一、安装MySQL"><a href="#一、安装MySQL" class="headerlink" title="一、安装MySQL"></a>一、安装MySQL</h1><p>在Ubuntu中，默认情况下，只有最新版本的MySQL包含在APT软件包存储库中,要安装它，只需更新服务器上的包索引并安装默认包apt-get。</p>
+<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br></pre></td></tr></table></figure></div>]]></content>
+      <categories>
+        <category>ubuntu</category>
+      </categories>
+      <tags>
+        <tag>ubuntu</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Ubuntu22.04安装jdk8、redis、srs</title>
     <url>/archives/735f2f7d/</url>
     <content><![CDATA[<h1 id="jdk8"><a href="#jdk8" class="headerlink" title="jdk8"></a>jdk8</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt install openjdk-8-jre-headless</span><br></pre></td></tr></table></figure></div>
@@ -1375,8 +1387,8 @@ var vm = new Vue({
         <category>Vue</category>
       </categories>
       <tags>
-        <tag>前端</tag>
         <tag>Vue</tag>
+        <tag>前端</tag>
         <tag>RuoYi</tag>
       </tags>
   </entry>
