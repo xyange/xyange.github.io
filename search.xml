@@ -23,7 +23,11 @@
     <title>ubuntu18.04安装mysql5.7</title>
     <url>/archives/865f1804/</url>
     <content><![CDATA[<h1 id="一、安装MySQL"><a href="#一、安装MySQL" class="headerlink" title="一、安装MySQL"></a>一、安装MySQL</h1><p>在Ubuntu中，默认情况下，只有最新版本的MySQL包含在APT软件包存储库中,要安装它，只需更新服务器上的包索引并安装默认包apt-get。</p>
-<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br></pre></td></tr></table></figure></div>]]></content>
+<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="PLAINTEXT"><figure class="iseeu highlight /plaintext"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br></pre></td></tr></table></figure></div>
+<h2 id="1、安装mysql服务："><a href="#1、安装mysql服务：" class="headerlink" title="1、安装mysql服务："></a>1、安装mysql服务：</h2><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="BASH"><figure class="iseeu highlight /bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install mysql-server-5.7</span><br></pre></td></tr></table></figure></div>
+<p><img src="https://i-blog.csdnimg.cn/blog_migrate/bb134c430e22603d0612715346be1490.png" alt="在这里插入图片描述"></p>
+<h2 id="2、检查状态："><a href="#2、检查状态：" class="headerlink" title="2、检查状态："></a>2、检查状态：</h2><p>需要先安装net-tools</p>
+<div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="BASH"><figure class="iseeu highlight /bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install net-tools</span><br><span class="line"><span class="built_in">sudo</span> netstat -tap | grep mysql</span><br></pre></td></tr></table></figure></div>]]></content>
       <categories>
         <category>ubuntu</category>
       </categories>
@@ -1387,8 +1391,8 @@ var vm = new Vue({
         <category>Vue</category>
       </categories>
       <tags>
-        <tag>Vue</tag>
         <tag>前端</tag>
+        <tag>Vue</tag>
         <tag>RuoYi</tag>
       </tags>
   </entry>
@@ -1542,8 +1546,8 @@ var vm = new Vue({
       </categories>
       <tags>
         <tag>Android</tag>
-        <tag>区块链</tag>
         <tag>Java</tag>
+        <tag>区块链</tag>
       </tags>
   </entry>
   <entry>
