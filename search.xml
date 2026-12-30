@@ -32,7 +32,7 @@
 <p><img src="https://i-blog.csdnimg.cn/blog_migrate/035b9c20dcaa7a8e6039f8938fcd93ac.png" alt="在这里插入图片描述"></p>
 <h2 id="4、查看MySQL5-7默认账号和密码："><a href="#4、查看MySQL5-7默认账号和密码：" class="headerlink" title="4、查看MySQL5.7默认账号和密码："></a>4、查看MySQL5.7默认账号和密码：</h2><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="BASH"><figure class="iseeu highlight /bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> <span class="built_in">cat</span> /etc/mysql/debian.cnf</span><br></pre></td></tr></table></figure></div>
 <p><img src="https://i-blog.csdnimg.cn/blog_migrate/519ef524592036608a9672d302277d5e.png" alt="在这里插入图片描述"></p>
-]]></content>
+<h1 id="二、配置MySQL"><a href="#二、配置MySQL" class="headerlink" title="二、配置MySQL"></a>二、配置MySQL</h1><div class="highlight-wrap"autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" contenteditable="true"data-rel="BASH"><figure class="iseeu highlight /bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> mysql_secure_installation</span><br><span class="line">配置项较多，如下所示：</span><br><span class="line"></span><br><span class="line"><span class="comment">#1</span></span><br><span class="line">VALIDATE PASSWORD PLUGIN can be used to <span class="built_in">test</span> passwords...</span><br><span class="line">Press y|Y <span class="keyword">for</span> Yes, any other key <span class="keyword">for</span> No: N (我的选项)</span><br><span class="line"></span><br><span class="line"><span class="comment">#2</span></span><br><span class="line"> Please <span class="built_in">set</span> the password <span class="keyword">for</span> root here...</span><br><span class="line"> New password: (输入密码)</span><br><span class="line">Re-enter new password: (重复输入)</span><br><span class="line"></span><br><span class="line"><span class="comment">#3</span></span><br><span class="line"> By default, a MySQL installation has an anonymous user,</span><br><span class="line"> allowing anyone to <span class="built_in">log</span> into MySQL without having to have</span><br><span class="line"> a user account created <span class="keyword">for</span> them...</span><br><span class="line"> Remove anonymous <span class="built_in">users</span>? (Press y|Y <span class="keyword">for</span> Yes, any other key <span class="keyword">for</span> No) : N (我的选项)</span><br><span class="line"></span><br><span class="line"><span class="comment">#4</span></span><br><span class="line"> Normally, root should only be allowed to connect from</span><br><span class="line"> <span class="string">&#x27;localhost&#x27;</span>. This ensures that someone cannot guess at</span><br><span class="line"> the root password from the network...</span><br><span class="line"> Disallow root login remotely? (Press y|Y <span class="keyword">for</span> Yes, any other key <span class="keyword">for</span> No) : N (我的选项)</span><br><span class="line"></span><br><span class="line"><span class="comment">#5</span></span><br><span class="line"> By default, MySQL comes with a database named <span class="string">&#x27;test&#x27;</span> that</span><br><span class="line"> anyone can access...</span><br><span class="line"> Remove <span class="built_in">test</span> database and access to it? (Press y|Y <span class="keyword">for</span> Yes, any other key <span class="keyword">for</span> No) : N (我的选项)</span><br><span class="line"></span><br><span class="line"><span class="comment">#6</span></span><br><span class="line"> Reloading the privilege tables will ensure that all changes</span><br><span class="line"> made so far will take effect immediately.</span><br><span class="line"> Reload privilege tables now? (Press y|Y <span class="keyword">for</span> Yes, any other key <span class="keyword">for</span> No) : Y (我的选项)</span><br></pre></td></tr></table></figure></div>]]></content>
       <categories>
         <category>ubuntu</category>
       </categories>
@@ -378,8 +378,8 @@ public static double getDistance(double long1, double lat1, double long2, double
         <category>Android</category>
       </categories>
       <tags>
-        <tag>Java</tag>
         <tag>Android</tag>
+        <tag>Java</tag>
       </tags>
   </entry>
   <entry>
@@ -1396,8 +1396,8 @@ var vm = new Vue({
         <category>Vue</category>
       </categories>
       <tags>
-        <tag>前端</tag>
         <tag>Vue</tag>
+        <tag>前端</tag>
         <tag>RuoYi</tag>
       </tags>
   </entry>
@@ -1550,8 +1550,8 @@ var vm = new Vue({
         <category>区块链</category>
       </categories>
       <tags>
-        <tag>Java</tag>
         <tag>Android</tag>
+        <tag>Java</tag>
         <tag>区块链</tag>
       </tags>
   </entry>
